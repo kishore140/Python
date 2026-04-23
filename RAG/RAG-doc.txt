@@ -1,0 +1,21 @@
+RAG stands for Retrieval Augmented Generation
+
+it used for LLM to learn from external data or specific data to execute task(Eg: Open Book Exam)
+
+RAG End to End process
+
+Step 1: Document preparation for Input and coverting to text to feed into LLM
+Step 2: Chunking or tokenization
+Step 3: tokens are converted into embedding vectors & Mapping
+Step 4: Storing vectors in Vector DB
+Step 5: serach or semantic serach
+
+RAG Implementation
+
+1. OPEN AI Key
+2. VS Code
+3. Python installed
+
+To create Virtual Environment
+
+python3 -m venv (venv name)
